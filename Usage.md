@@ -58,7 +58,7 @@ You know some software's asking for admin privileges when you run them. They are
 ```bash
 pyrcedit --set-requested-execution-level <level>
 ```
-There are three <level>'s you can use in here. asInvoker | highestAvailable | requireAdministrator
+There are three levels you can use in here. asInvoker | highestAvailable | requireAdministrator
 -
 **asInvoker** : The application runs at the same permission level as the process that started it. You can elevate the application to a higher permission level by selecting Run as Administrator
 
