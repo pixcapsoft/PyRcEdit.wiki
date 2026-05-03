@@ -18,3 +18,5 @@ PyRcEdit don't need to install on your system. It works as `single executable`. 
 6. Now in Edit environment variable window click the `New` button and then paste the folder path you copied earlier and press enter.
 7. Click on the Ok in every window you opened. Congratulations! You have successfully installed the PyRcEdit on Your system.
 8. To ensure it installed and working fine open your command prompt and type ```pyrcedit -h``` command. If you see the help menu you have successfully installed the PyRcEdit. If you see command not found, you have made mistake somewhere. Try redoing above steps.
+
+### Next is learn how to use PyRcEdit. Visit the [Usage Guide](https://github.com/pixcapsoft/PyRcEdit/wiki/Usage)
